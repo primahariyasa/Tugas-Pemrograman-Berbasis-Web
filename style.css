@@ -1,0 +1,20 @@
+/* File external CSS untuk modularitas */
+body {
+  font-family: "Inter", sans-serif;
+}
+
+#popup.show {
+  display: flex;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
